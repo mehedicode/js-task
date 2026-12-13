@@ -9,13 +9,13 @@ while (num < 100) {
 }
 
 
-// even
+// // even
 
-let num = 78;
-while ( num <= 98){
-    if ( num % 2 ===0){
-        console.log(num);
-    }
-    num++;
-}
+// let num = 78;
+// while ( num <= 98){
+//     if ( num % 2 ===0){
+//         console.log(num);
+//     }
+//     num++;
+// }
 
